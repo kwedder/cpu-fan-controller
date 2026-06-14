@@ -1,0 +1,8 @@
+[package]
+name = "cpu-fan-controller"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+gtk = { version = "0.11.3", package = "gtk4" }
+glib = "0.21.3"
